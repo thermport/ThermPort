@@ -111,6 +111,12 @@ ThermPort 会保存约 400 天的分钟级历史数据，可以按日、周、�
 **能控制风扇转速吗？**
 不能。ThermPort 只读取数据，不改动风扇。需要控制风扇可以用 Macs Fan Control 或 TG Pro。
 
+## English
+
+ThermPort is a Mac system monitor that looks good, is simple to set up and stays light. Ten metrics in the menu bar, 15 color themes, live charts, alerts, and about 400 days of history for PDF reports. 14-day free trial, one-time purchase. For Apple Silicon Macs (M1–M6) with macOS 14 or later.
+
+Website: <https://thermport.com/>
+
 ## 反馈
 
 这个页面由 ThermPort 团队维护。ThermPort 不是开源软件，这里用来介绍软件和收集反馈：遇到问题或有建议，可以在这里提 Issue，或者写信到 <contact@thermport.com>。
