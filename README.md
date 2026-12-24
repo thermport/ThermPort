@@ -2,8 +2,6 @@
 
 ![ThermPort 在 Mac 菜单栏显示温度、风扇、内存、CPU、GPU 等指标](https://thermport.com/screenshots/hero-menubar.png)
 
-[官网](https://thermport.com/zh/) · [下载试用](https://thermport.com/ThermPort-1.2.6.dmg) · [使用指南](https://thermport.com/zh/guides/) · [English](https://thermport.com/)
-
 ThermPort 是我们开发的一款 Mac 系统监控软件。初衷是做一款界面好看、设置简单，同时又足够轻量的工具：菜单栏是每天都会看到的地方，除了功能，显示效果也很重要。
 
 它把温度、CPU、GPU、内存、风扇等 10 项指标显示在菜单栏，点击任意一项就能看到实时曲线和详细数据。适用于 M1–M6 芯片、macOS 14 或更高版本，可以免费试用 14 天，无需注册。
@@ -11,6 +9,7 @@ ThermPort 是我们开发的一款 Mac 系统监控软件。初衷是做一款�
 - 官网和可交互的菜单栏演示：<https://thermport.com/zh/>
 - 下载试用（2.8 MB）：<https://thermport.com/ThermPort-1.2.6.dmg>
 - 使用指南：<https://thermport.com/zh/guides/>
+- English: <https://thermport.com/>
 
 ## 能显示什么
 
