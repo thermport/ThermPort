@@ -9,8 +9,14 @@ ThermPort 是我们开发的一款 Mac 系统监控软件。初衷是做一款�
 它把温度、CPU、GPU、内存、风扇等 10 项指标显示在菜单栏，点击任意一项就能看到实时曲线和详细数据。适用于 M1–M6 芯片、macOS 14 或更高版本，可以免费试用 14 天，无需注册。
 
 - 官网和可交互的菜单栏演示：<https://thermport.com/zh/>
-- 下载试用（2.8 MB）：<https://thermport.com/ThermPort-1.2.6.dmg>
+- 下载试用（2.8 MB）：<https://thermport.com/ThermPort-1.2.8.dmg>
 - 使用指南：<https://thermport.com/zh/guides/>
+
+也可以用 Homebrew 安装：
+
+```bash
+brew install --cask thermport/tap/thermport
+```
 
 ## 能显示什么
 
