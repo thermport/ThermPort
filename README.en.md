@@ -99,7 +99,7 @@ A fuller comparison is in [Mac menu bar monitors compared](https://thermport.com
 
 ## Price and trial
 
-$9.99, currently $6.99, one-time purchase, for up to 3 Macs. You can try it free for 14 days first, with every feature and no sign-up.
+One-time purchase: $3.99 for one Mac (Single), $7.99 for up to 3 Macs (Family), $19.90 for up to 10 Macs (Group). You can try it free for 14 days first, with every feature and no sign-up.
 
 ## Questions
 
