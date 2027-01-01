@@ -9,7 +9,7 @@ ThermPort is a system monitor for the Mac that we make. We wanted one that looks
 It puts ten metrics in the menu bar, among them temperature, CPU, GPU, memory and fan speed. Click any of them for a live chart and the details. For M1–M6 Macs with macOS 14 or later, with a 14-day free trial and no sign-up.
 
 - Website with an interactive menu bar: <https://thermport.com/>
-- Download the trial (2.8 MB): <https://thermport.com/ThermPort-1.2.8.dmg>
+- Download the trial (2.9 MB): <https://thermport.com/ThermPort-1.3.dmg>
 - Guides: <https://thermport.com/guides/>
 
 Or install it with Homebrew:
